@@ -3,13 +3,13 @@
 lockfile_version = 3
 
 [[tools.aws]]
-version = "2.38.1"
+version = "2.43.3"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.38.1"]
+specifiers = ["2.43.3"]
 
 [tools.aws."platforms.linux-x64"]
-checksum = "sha256:b11ed416d91f4251da363a17706938eeaf0e520745754c104c0c1890dd8363c7"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.38.1.zip"
+checksum = "sha256:9308a3d27aa5f34985ed59ff79bfd29b5378d407eee9d507f86e8f8da5a17919"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.3.zip"
 
 [[tools.ecspresso]]
 version = "2.8.7"
